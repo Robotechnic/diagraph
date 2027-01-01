@@ -73,4 +73,4 @@ $(EPSRCDIR) $(EPSRCDIR)/configure: | libexpat-src.tar.xz
 	tar xf libexpat-src.tar.xz -C $(EPSRCDIR) --strip=1
 
 libexpat-src.tar.xz:
-	curl -L "https://github.com/libexpat/libexpat/releases/download/R_2_7_5/expat-2.7.5.tar.xz" -o libexpat-src.tar.xz
+	curl -L "https://github.com/libexpat/libexpat/releases/download/R_2_11_0/expat-2.11.0.tar.xz" -o libexpat-src.tar.xz
